@@ -1,0 +1,330 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+
+
+
+  
+  
+  <meta name="theme-color" content="#f6f8fc">
+  <meta name="description" content="Jayapriya R — Artificial Intelligence and Data Science student aiming to become an AI Engineer.">
+  <title>Jayapriya R | Aspiring AI Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #090d18;
+      --panel: #101827;
+      --panel-2: #131f31;
+      --text: #edf3ff;
+      --muted: #9aa9bf;
+      --line: rgba(157, 181, 216, .16);
+      --cyan: #68e1e8;
+      --violet: #a995ff;
+      --green: #8ee6bd;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 92px; }
+    body {
+      margin: 0; color: var(--text); background:
+        radial-gradient(ellipse at 78% 4%, rgba(103, 85, 205, .18), transparent 34rem),
+        radial-gradient(ellipse at 5% 35%, rgba(47, 185, 198, .10), transparent 30rem),
+        var(--bg);
+      font-family: "Manrope", sans-serif; line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    .wrap { width: min(var(--max), calc(100% - 44px)); margin: auto; }
+    .mono, .eyebrow, .tag { font-family: "DM Mono", monospace; }
+    .mono, .eyebrow { letter-spacing: .08em; text-transform: uppercase; }
+    .topbar {
+      position: sticky; top: 0; z-index: 20; backdrop-filter: blur(18px);
+      background: rgba(9, 13, 24, .82); border-bottom: 1px solid var(--line);
+    }
+    .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { font-weight: 800; letter-spacing: -.04em; font-size: 1.12rem; }
+    .brand span { color: var(--cyan); }
+    .nav-links { display: flex; align-items: center; gap: 26px; color: var(--muted); font-size: .86rem; }
+    .nav-links a:hover, .nav-links a:focus-visible { color: var(--cyan); }
+    .menu-toggle { display: none; color: var(--text); background: transparent; border: 1px solid var(--line); border-radius: 10px; padding: 8px 11px; font: inherit; }
+    .hero { min-height: 650px; display: grid; grid-template-columns: 1.25fr .75fr; align-items: center; gap: 64px; padding: 86px 0 92px; }
+    .eyebrow { color: var(--cyan); font-size: .76rem; }
+    h1 { margin: 18px 0 14px; font-size: clamp(3.1rem, 7vw, 5.9rem); line-height: 1.02; letter-spacing: -.075em; }
+    h1 .accent { display: block; color: transparent; background: linear-gradient(100deg, var(--cyan), var(--violet)); -webkit-background-clip: text; background-clip: text; }
+    .hero-copy { max-width: 650px; color: var(--muted); font-size: 1.06rem; }
+    .hero-copy strong { color: var(--text); font-weight: 700; }
+    .actions { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 30px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 12px 18px; border-radius: 10px; border: 1px solid var(--line); font-weight: 700; font-size: .9rem; transition: transform .2s, border-color .2s, background .2s; }
+    .btn:hover { transform: translateY(-3px); border-color: var(--cyan); }
+    .btn.primary { color: #061217; background: linear-gradient(110deg, var(--cyan), #a8f0e0); border: 0; }
+    .hero-card { position: relative; padding: 28px; border: 1px solid var(--line); border-radius: 22px; background: linear-gradient(145deg, rgba(22, 34, 54, .94), rgba(13, 21, 35, .88)); box-shadow: 0 24px 80px rgba(0,0,0,.25); }
+    .hero-card:before { content: ""; position: absolute; inset: -1px; z-index: -1; border-radius: inherit; background: linear-gradient(145deg, rgba(104,225,232,.45), transparent 42%, rgba(169,149,255,.35)); filter: blur(16px); opacity: .5; }
+    .terminal-top { display: flex; gap: 7px; padding-bottom: 22px; border-bottom: 1px solid var(--line); }
+    .dot { width: 9px; height: 9px; border-radius: 50%; background: #53637a; }
+    .terminal-label { margin-left: auto; color: #74859e; font: .7rem "DM Mono", monospace; }
+    .code-lines { padding-top: 22px; font: .85rem/2 "DM Mono", monospace; color: var(--muted); }
+    .code-lines .key { color: var(--violet); }
+    .code-lines .value { color: var(--green); }
+    .code-lines .cyan { color: var(--cyan); }
+    .status { display: flex; align-items: center; gap: 9px; margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; }
+    .status i { width: 7px; height: 7px; background: var(--green); border-radius: 50%; box-shadow: 0 0 12px var(--green); }
+    section { padding: 78px 0; border-top: 1px solid var(--line); }
+    .section-head { margin-bottom: 32px; }
+    .section-head .eyebrow { margin-bottom: 8px; }
+    h2 { margin: 0; font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.06em; line-height: 1.15; }
+    .section-intro { max-width: 680px; color: var(--muted); margin: 14px 0 0; }
+    .about-grid { display: grid; grid-template-columns: 1.2fr .8fr; gap: 22px; }
+    .panel { background: rgba(16, 24, 39, .82); border: 1px solid var(--line); border-radius: 17px; padding: 26px; }
+    .panel p { color: var(--muted); margin: 0; }
+    .quick-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .fact { padding: 17px; border-radius: 12px; background: var(--panel-2); }
+    .fact strong { display: block; font-size: 1.05rem; }
+    .fact span { color: var(--muted); font-size: .75rem; }
+    .skill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+    .skill-card h3, .project-card h3 { margin: 0 0 15px; font-size: 1.04rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag { padding: 7px 10px; border-radius: 7px; border: 1px solid rgba(104,225,232,.17); background: rgba(104,225,232,.06); color: #bceef0; font-size: .72rem; }
+    .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+    .project-card { position: relative; display: flex; flex-direction: column; min-height: 290px; }
+    .project-number { color: var(--cyan); font: .75rem "DM Mono", monospace; margin-bottom: 18px; }
+    .project-card p { color: var(--muted); font-size: .92rem; margin: 0 0 20px; }
+    .project-card ul { color: var(--muted); padding-left: 19px; margin: 0 0 22px; font-size: .86rem; }
+    .project-card li + li { margin-top: 7px; }
+    .project-card .tags { margin-top: auto; }
+    .project-link { display: inline-flex; margin-top: 18px; color: var(--cyan); font-size: .83rem; font-weight: 700; }
+    .timeline { display: grid; gap: 14px; }
+    .timeline-item { display: grid; grid-template-columns: 150px 1fr; gap: 22px; padding: 22px 24px; }
+    .timeline-date { color: var(--cyan); font: .76rem "DM Mono", monospace; }
+    .timeline-item h3 { margin: 0 0 5px; font-size: 1rem; }
+    .timeline-item p { color: var(--muted); margin: 0; font-size: .88rem; }
+    .contact-box { display: flex; justify-content: space-between; align-items: center; gap: 28px; padding: 34px; border: 1px solid rgba(104,225,232,.25); border-radius: 20px; background: linear-gradient(115deg, rgba(104,225,232,.08), rgba(169,149,255,.08)); }
+    .contact-box p { margin: 10px 0 0; color: var(--muted); }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 10px; }
+    footer { padding: 26px 0 36px; color: #718198; font-size: .78rem; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid var(--line); padding-top: 22px; }
+    .reveal { animation: rise .7s both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+    @media (max-width: 800px) {
+      .hero { grid-template-columns: 1fr; gap: 34px; min-height: auto; padding: 76px 0; }
+      .hero-card { max-width: 560px; }
+      .about-grid { grid-template-columns: 1fr; }
+      .skill-grid { grid-template-columns: repeat(2, 1fr); }
+      .contact-box { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 600px) {
+      .wrap { width: min(100% - 32px, var(--max)); }
+      .nav { min-height: 64px; }
+      .menu-toggle { display: inline-flex; }
+      .nav-links { display: none; position: absolute; top: 64px; left: 0; right: 0; padding: 18px 22px 22px; flex-direction: column; align-items: flex-start; gap: 15px; background: #0d1422; border-bottom: 1px solid var(--line); }
+      .nav-links.open { display: flex; }
+      .hero { padding: 65px 0; }
+      .hero-copy { font-size: .98rem; }
+      section { padding: 62px 0; }
+      .skill-grid, .project-grid { grid-template-columns: 1fr; }
+      .timeline-item { grid-template-columns: 1fr; gap: 7px; }
+      .quick-facts { grid-template-columns: 1fr 1fr; }
+      .contact-box { padding: 24px; }
+      .footer-inner { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+    }
+  
+    :root{--bg:#f6f8fc;--panel:#ffffff;--panel-2:#eef2f9;--text:#152033;--muted:#46556c;--line:#d8e0ec;--cyan:#0b6f7a;--violet:#5b45c9;--green:#146c49;--top:rgba(255,255,255,.92);--btn:#ffffff;color-scheme:light}
+    :root[data-theme="dark"]{--bg:#090d18;--panel:#101827;--panel-2:#131f31;--text:#edf3ff;--muted:#9aa9bf;--line:rgba(157,181,216,.16);--cyan:#68e1e8;--violet:#a995ff;--green:#8ee6bd;--top:rgba(9,13,24,.9);--btn:#061217;color-scheme:dark}
+    .topbar,.nav-links{background:var(--top)}
+    .hero-card,.panel{background:var(--panel)}
+    .hero-card{box-shadow:0 18px 50px rgba(30,50,90,.10)}
+    .btn.primary{background:var(--cyan);color:var(--btn)}
+    .tag{color:var(--text);border-color:var(--line);background:var(--panel-2)}
+    footer,.terminal-label{color:var(--muted)}
+    h2{font-size:1.9rem;letter-spacing:-.03em}
+    h1{font-size:clamp(2.6rem,6vw,4.4rem);letter-spacing:-.05em}
+    body,p,li,h3,.brand,.nav-links,.menu-toggle,.eyebrow,.hero-copy,.btn,.code-lines,.terminal-label,.status,.fact strong,.fact span,.tag,.project-number,.project-card p,.project-card ul,.project-link,.timeline-date,.timeline-item h3,.timeline-item p,.skill-card h3,.project-card h3,footer{font-size:1rem}
+    p,li{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+    .contact-box p{text-align:left}
+    .panel,.hero-card{transition:transform .2s,box-shadow .2s}
+    .panel:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(30,50,90,.12)}
+    .reveal{animation:none}
+    .hero-card img,.project-card img{display:block;max-width:100%;margin-bottom:16px;border-radius:12px}
+    .hero-card img{width:120px;height:120px;object-fit:cover}
+    @media (max-width:600px){.nav-links{background:var(--bg)}.quick-facts{grid-template-columns:1fr}}
+      .menu-toggle.theme{display:inline-flex;cursor:pointer}
+  </style>
+
+
+  <div class="topbar">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">JAYAPRIYA<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a><button class="menu-toggle theme" id="themeToggle" type="button">Dark mode</button>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <div class="wrap">
+      <header class="hero" id="home">
+        <div class="reveal">
+          <div class="eyebrow">Aspiring AI Engineer</div>
+          <h1>Hi, I'm<br><span class="accent">Jayapriya R.</span></h1>
+          <p class="hero-copy">I’m a B.Tech Artificial Intelligence and Data Science student with one goal: to become an <strong>AI Engineer</strong>. I’m building my foundation in <strong>Python, machine learning basics, data handling and databases</strong> through academic projects and hands-on learning.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">Explore my projects <span aria-hidden="true">↗</span></a>
+            <a class="btn" href="mailto:jayapriyaramprasad@gmail.com">Get in touch</a><!--resume-->
+          </div>
+        </div>
+        <aside class="hero-card reveal" aria-label="Developer profile summary">
+          <img src="photo.jpg" alt="Jayapriya R" onerror="this.remove()">
+          <div class="terminal-top"><i class="dot"></i><i class="dot"></i><i class="dot"></i><span class="terminal-label">profile.py</span></div>
+          <div class="code-lines">
+            <div><span class="key">name</span> = <span class="value">"Jayapriya R"</span></div>
+            <div><span class="key">degree</span> = <span class="value">"B.Tech AI &amp; DS"</span></div>
+            <div><span class="key">goal</span> = <span class="value">"AI Engineer"</span></div>
+            <div><span class="key">focus</span> = [</div>
+            <div>&nbsp;&nbsp;<span class="cyan">"Artificial Intelligence"</span>,</div>
+            <div>&nbsp;&nbsp;<span class="cyan">"Machine Learning (Basics)"</span>,</div>
+            <div>&nbsp;&nbsp;<span class="cyan">"Data &amp; Databases"</span></div>
+            <div>]</div>
+            <div><span class="key">mindset</span> = <span class="value">"Always learning"</span></div>
+          </div>
+          <div class="status"><i></i> Open to learning and internship opportunities</div>
+        </aside>
+      </header>
+
+      <section id="about">
+        <div class="section-head"><div class="eyebrow">01 / About</div><h2>A little about me.</h2></div>
+        <div class="about-grid">
+          <div class="panel">
+            <p>I’m pursuing a B.Tech in Artificial Intelligence and Data Science at Velalar College of Engineering and Technology. My aim is to become an AI Engineer who builds useful, reliable applications. So far I have studied programming, relational databases and data processing, and built a Genetic Algorithm route optimizer and a QR code threat investigation system. My next step is to strengthen my machine learning foundations through practice and an internship.</p>
+          </div>
+          <div class="quick-facts">
+            <div class="fact"><strong>8.18 / 10</strong><span>Current CGPA</span></div>
+            <div class="fact"><strong>2024–2028</strong><span>Degree timeline</span></div>
+            <div class="fact"><strong>Python · Java · C</strong><span>Programming</span></div>
+            <div class="fact"><strong>Erode, India</strong><span>Study location</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="section-head"><div class="eyebrow">02 / Toolkit</div><h2>Skills &amp; technologies.</h2><p class="section-intro">Technologies and concepts I have studied or used in my academic work. I’m continuing to build depth through practice.</p></div>
+        <div class="skill-grid">
+          <article class="panel skill-card"><h3>Programming</h3><div class="tags"><span class="tag">Python · Basics</span><span class="tag">Java</span><span class="tag">SQL</span><span class="tag">C</span></div></article>
+          <article class="panel skill-card"><h3>Databases</h3><div class="tags"><span class="tag">MySQL</span><span class="tag">PostgreSQL</span><span class="tag">SQLite</span><span class="tag">RDBMS</span></div></article>
+          <article class="panel skill-card"><h3>AI &amp; Data</h3><div class="tags"><span class="tag">Machine Learning · Basics</span><span class="tag">Data Handling</span><span class="tag">Basic Data Processing</span><span class="tag">Genetic Algorithm</span></div></article>
+          <article class="panel skill-card"><h3>Web &amp; Backend</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Flask</span><span class="tag">REST API</span></div></article>
+          <article class="panel skill-card"><h3>Libraries &amp; Frameworks</h3><div class="tags"><span class="tag">OpenCV</span><span class="tag">React</span><span class="tag">Vite</span></div></article>
+          <article class="panel skill-card"><h3>Developer Tools</h3><div class="tags"><span class="tag">Git</span><span class="tag">GitHub</span><span class="tag">VS Code</span><span class="tag">Eclipse</span></div></article>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="section-head"><div class="eyebrow">03 / Selected work</div><h2>Projects I've worked on.</h2><p class="section-intro">A selection of academic projects focused on problem-solving, application development and practical implementation.</p></div>
+        <div class="project-grid">
+          <article class="panel project-card">
+            <div class="project-number">PROJECT 01</div>
+            <img src="qrshield.png" alt="Project screenshot" onerror="this.remove()">
+            <h3>QRShield AI — QR Code Threat Investigation System</h3>
+            <p>A full-stack application that decodes QR codes and investigates embedded URLs, presenting the analysis through a React dashboard and Flask backend.</p>
+            <ul>
+              <li>Implemented QR decoding with OpenCV and a Flask REST API.</li>
+              <li>Added 11-rule heuristic URL analysis and Google Safe Browsing integration.</li>
+              <li>Classified scan results into four risk/outcome categories and stored scan history in SQLite.</li>
+              <li>Validated the backend with 36 automated tests.</li>
+            </ul>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">OpenCV</span><span class="tag">React</span><span class="tag">SQLite</span></div>
+            <a class="project-link" href="https://github.com/jayapriyaramprasad-lang" target="_blank" rel="noopener noreferrer">View GitHub profile ↗</a>
+          </article>
+          <article class="panel project-card">
+            <div class="project-number">PROJECT 02</div>
+            <img src="emergency-exit.png" alt="Project screenshot" onerror="this.remove()">
+            <h3>Emergency Exit GA — Evacuation Route Optimizer</h3>
+            <p>A Flask web application that uses a Genetic Algorithm to identify evacuation routes on an 8×8 building grid.</p>
+            <ul>
+              <li>Modelled normal evacuation, fire emergency, blocked corridor and high congestion scenarios.</li>
+              <li>Used a grid-based representation to explore route options under different conditions.</li>
+            </ul>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Flask</span><span class="tag">Genetic Algorithm</span></div>
+            <a class="project-link" href="https://github.com/jayapriyaramprasad-lang" target="_blank" rel="noopener noreferrer">View GitHub profile ↗</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience">
+        <div class="section-head"><div class="eyebrow">04 / Experience &amp; learning</div><h2>Practical exposure.</h2></div>
+        <div class="timeline">
+          <article class="panel timeline-item">
+            <div class="timeline-date">8QUEENS</div>
+            <div><h3>Mobile Application Development — Hands-on Training</h3><p>Participated in a six-day hands-on training programme at 8Queens Software Technologies, gaining exposure to mobile application development concepts and implementation.</p></div>
+          </article>
+          <article class="panel timeline-item">
+            <div class="timeline-date">PAPER PRESENTATION</div>
+            <div><h3>Creafest ’25 — KPR Institute of Engineering and Technology</h3><p>Presented a paper on “Artificial Intelligence and Data Science in Childbirth”.</p></div>
+          </article>
+          <article class="panel timeline-item">
+            <div class="timeline-date">ACTIVITIES</div>
+            <div><h3>Hackathons &amp; technical events</h3><p>Participated in the Women Hackathon at Kumaraguru College of Technology and Quantix 2026, a 24-hour hackathon at K.S.R. College of Engineering. Also participated in a paper presentation at K.S.R. College of Engineering.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="education">
+        <div class="section-head"><div class="eyebrow">05 / Education</div><h2>Academic background.</h2></div>
+        <div class="timeline">
+          <article class="panel timeline-item"><div class="timeline-date">2024 — 2028</div><div><h3>B.Tech — Artificial Intelligence and Data Science</h3><p>Velalar College of Engineering and Technology, Anna University, Erode · CGPA: 8.18/10</p></div></article>
+          <article class="panel timeline-item"><div class="timeline-date">2023 — 2024</div><div><h3>Higher Secondary Certificate (HSC)</h3><p>Vallalar Higher Secondary School · 81.3%</p></div></article>
+          <article class="panel timeline-item"><div class="timeline-date">2021 — 2022</div><div><h3>Secondary School Leaving Certificate (SSLC)</h3><p>Vallalar Higher Secondary School · 78.2%</p></div></article>
+        </div>
+      </section>
+
+      <section id="certifications">
+        <div class="section-head"><div class="eyebrow">06 / Continuous learning</div><h2>Certifications &amp; workshops.</h2></div>
+        <div class="panel">
+          <ul style="margin:0; padding-left:20px; color:var(--muted)">
+            <li>Introduction to Big Data, Hadoop and Spark Developer — Simplilearn SkillUp</li>
+            <li>Flutter Workshop — 8Queens Software Technologies Private Limited (11 July 2026)</li>
+            <li>Data Analytics Master Class — NoviTech R&amp;D Private Limited</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="contact-box">
+          <div><div class="eyebrow">07 / Contact</div><h2>Let's connect.</h2><p>Interested in learning, collaborating and exploring internship opportunities.</p></div>
+          <div class="contact-links">
+            <a class="btn primary" href="mailto:jayapriyaramprasad@gmail.com">Email me ↗</a>
+            <a class="btn" href="https://www.linkedin.com/in/jayapriya-ramprasad-003aa2331/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a class="btn" href="https://github.com/jayapriyaramprasad-lang" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> Jayapriya R</span><span>Designed with curiosity and a love for learning.</span></div></footer>
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    menuToggle.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded', 'false');
+    }));
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', () => {
+      const dark = document.documentElement.dataset.theme !== 'dark';
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+      themeToggle.textContent = dark ? 'Light mode' : 'Dark mode';
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+
+
+
+</body></html>
